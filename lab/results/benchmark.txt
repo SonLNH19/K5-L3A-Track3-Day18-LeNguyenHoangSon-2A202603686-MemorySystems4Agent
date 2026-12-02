@@ -1,0 +1,16 @@
+﻿Compact threshold: 600 tokens, keep 4 messages
+Quality = 5 x recall_points (0-5). Estimator = ceil(len(strip(text)) / 4).
+
+## Standard benchmark (conversations.json): 10 conversations, 101 turns, 14 recall questions
+
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---|---|---|---|---|---|
+| Baseline | 2544 | 10960 | 0.000 | 0.00 | 0 | 0 |
+| Advanced | 2702 | 22753 | 1.000 | 5.00 | 569 | 0 |
+
+## Long-context stress benchmark (advanced_long_context.json): 1 conversations, 16 turns, 3 recall questions
+
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---|---|---|---|---|---|
+| Baseline | 2574 | 21446 | 0.000 | 0.00 | 0 | 0 |
+| Advanced | 2697 | 9984 | 1.000 | 5.00 | 740 | 10 |
