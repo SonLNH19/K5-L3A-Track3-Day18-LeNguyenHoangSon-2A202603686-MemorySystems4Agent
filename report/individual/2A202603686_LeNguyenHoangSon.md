@@ -4,7 +4,7 @@
 
 - Họ và tên: Lê Nguyễn Hoàng Sơn
 - MSSV: 2A202603686
-- Link repo và commit code đã chạy: [điền link repo] · commit `[điền hash sau khi commit]`
+- Link repo và commit code đã chạy: https://github.com/SonLNH19/K5-L3A-Track3-Day18-LeNguyenHoangSon-2A202603686-MemorySystems4Agent · commit `71c9e60`
 - Môi trường: Windows 11 Pro, PowerShell 5.1, `.venv` Python 3.12.10 (pytest 8.4.2, python-dotenv 1.0.1, tabulate 0.9.0). Chạy offline, không cần API key.
 - Lệnh:
 
